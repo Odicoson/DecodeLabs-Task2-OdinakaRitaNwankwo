@@ -1,10 +1,9 @@
 # Project 2: Data Classification Using AI 🌸
-### DecodeLabs Industrial Training Kit | Batch 2026
 
 ---
 
 ## 📌 Overview
-This project builds a **K-Nearest Neighbors (KNN) classification model** that learns to identify iris flower species from physical measurements. It demonstrates the full supervised learning pipeline — from raw data to live predictions.
+This project builds a **K-Nearest Neighbors (KNN) classification model** that learns to identify iris flower species from physical measurements. It demonstrates the full supervised learning pipeline from raw data to live predictions.
 
 ---
 
@@ -83,7 +82,7 @@ Majority vote → predicted species
 | Testing Samples | 30 |
 
 ### Confusion Matrix
-![Confusion Matrix](confusion_matrix.png)
+<img width="607" height="581" alt="confusion_matrix" src="https://github.com/user-attachments/assets/9843308b-df28-414b-b7cc-eab53025e720" />
 
 All 30 test flowers were correctly classified — 0 errors across all 3 species.
 
@@ -101,24 +100,13 @@ All 30 test flowers were correctly classified — 0 errors across all 3 species.
 ---
 
 ## ▶️ How to Run
-
-**1. Clone the repository**
+Code works in PyCharm
+Run the Flower_Classifier
 ```bash
-git clone https://github.com/YOUR_USERNAME/DecodeLabs-AI-Projects.git
-cd DecodeLabs-AI-Projects/Project2
+python Flower_Classifier.py
 ```
 
-**2. Install dependencies**
-```bash
-pip install -r requirements.txt
-```
-
-**3. Run the classifier**
-```bash
-python classifier.py
-```
-
-**4. Try the live prediction**
+Try the live prediction
 When prompted, enter 4 flower measurements:
 ```
 Sepal length (cm): 5.1
@@ -128,24 +116,6 @@ Petal width  (cm): 0.2
 → Predicted Species: Setosa 🌸
 ```
 
----
-
-## 📁 File Structure
-```
-Project2/
-├── classifier.py          # Main classification script
-├── confusion_matrix.png   # Auto-generated confusion matrix chart
-└── README.md              # This file
-```
-
----
-
-## 💡 Key Learnings
-- **Why we split data:** Training and testing on the same data would be like giving a student the exam answers before the test — it proves nothing. The 30 test flowers were never shown to the model during training.
-- **Why we scale features:** Without StandardScaler, measurements in larger units would unfairly dominate the KNN distance calculation.
-- **Why F1 Score matters:** Accuracy alone can be misleading on imbalanced datasets. F1 Score gives a more complete picture of model performance.
-
----
 
 ## Intern
 Odinaka R. Nwankwo
